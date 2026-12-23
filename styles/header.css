@@ -1,0 +1,51 @@
+/* ---------------- HEADER ---------------- */
+header {
+    background: linear-gradient(to right, #b79fff, #d79fff);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    padding: 10px 0;
+    transition: background 0.3s ease;
+}
+
+/* เพิ่มความเข้มและคมแบบหน้า index */
+header.navbar-dark {
+    background: linear-gradient(to right, #a68cff, #c87eff);
+}
+
+.navbar {
+    background: transparent !important;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: #111 !important;
+    font-size: 1.2rem;
+    letter-spacing: 0.3px;
+}
+
+.navbar-nav .nav-link {
+    color: #222 !important;
+    font-weight: 600;
+    margin: 0 10px;
+    transition: all 0.25s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #6a00ff !important;
+    transform: translateY(-1px);
+}
+
+/* ส่วนด้านขวา (เข้าสู่ระบบ / ลงทะเบียน) */
+.navbar .ml-auto a {
+    color: #222 !important;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.navbar .ml-auto a:hover {
+    color: #6a00ff !important;
+}
+
+/* เพิ่มเส้นขอบล่างบาง ๆ ให้ดูชัดขึ้น */
+header {
+    border-bottom: 3px solid rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,130 @@
+/* ====== สีพื้นหลังทั่วหน้าเว็บ ====== */
+body {
+  background: linear-gradient(180deg, #f3eaff 0%, #ece4ff 35%, #e7defa 70%, #e2d8f7 100%);
+  font-family: 'Prompt', sans-serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* ====== Header ====== */
+header {
+  background: linear-gradient(90deg, #e6d0ff, #e5c8ff, #dcbcff);
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+  padding: 10px 40px;
+}
+
+header a.logo {
+  font-weight: 700;
+  color: #4b0082;
+  font-size: 1.3rem;
+}
+
+/* ====== Hero Section ====== */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.4)), url('images/bg_concert.jpg') center/cover no-repeat;
+  text-align: center;
+  padding: 150px 20px;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.hero h1 span {
+  background: linear-gradient(to right, #b26eff, #7d6eff, #5e82ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin: 15px 0 25px;
+  color: #f8f8ff;
+}
+
+.btn-gradient {
+  background: linear-gradient(90deg, #f2a9ff, #a0a6ff);
+  border: none;
+  padding: 10px 30px;
+  border-radius: 25px;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-gradient:hover {
+  background: linear-gradient(90deg, #c686ff, #7a80ff);
+  box-shadow: 0 4px 12px rgba(160, 120, 255, 0.5);
+}
+
+/* ====== Section Concert ====== */
+.recommended {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.recommended h2 {
+  color: #3b227a;
+  font-weight: 600;
+}
+
+.concert-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.concert-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(180, 120, 255, 0.15);
+  overflow: hidden;
+  width: 300px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.concert-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(150, 90, 255, 0.25);
+}
+
+.concert-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.concert-info {
+  padding: 20px;
+}
+
+.btn-outline {
+  border: 2px solid #9d7cff;
+  color: #6c3cff;
+  text-decoration: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.btn-outline:hover {
+  background: linear-gradient(90deg, #c79eff, #a592ff);
+  color: #fff;
+  border-color: transparent;
+}
+
+/* ====== Footer ====== */
+footer {
+  background: linear-gradient(90deg, #e6d0ff, #dfc8ff, #d2baff);
+  color: #4b0082;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.9rem;
+}
